@@ -1,6 +1,6 @@
-# IPA-SEC — IoT Protocol Attack Security Classifier
+# iPASECIoT — iPASecIoT: An intelligent pipeline for automatic and adaptive feature extraction for secure IoT device identification and intrusion detection
 
-> A modular, multi-output machine learning and deep learning pipeline for classifying IoT network traffic by **device type** and **attack category** simultaneously, using the NIMLAB IoT Dataset 2025.
+> A modular, multi-output machine learning and deep learning pipeline for classifying IoT network traffic by **device type** and **attack category** simultaneously.
 
 ---
 
@@ -280,4 +280,4 @@ scienceplots  >= 2.0
 
 ## License
 
-This project is released for academic and research use. Please cite the NIMLAB IoT Dataset 2025 if you use this pipeline in published work.
+This project is released for academic and research use. Please cite the original paper if you use this pipeline in published work.
